@@ -1,0 +1,495 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/SC_CPU/modelsimnewnew
+vaddr_adder
+Z0 VDg1SIo80bB@j0V0VzS_@n1
+r1
+!s85 0
+31
+!i10b 1
+!s100 IMhzekm48AYzFjbPRZj5>0
+IZcYzzbR@?AXmSO<mB:KG41
+Z1 dD:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew
+Z2 w1779099784
+Z3 8D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_muxs.v
+Z4 FD:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_muxs.v
+L0 18
+Z5 OL;L;10.5;63
+Z6 !s108 1781608144.000000
+Z7 !s107 xgriscv_defines.v|D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_muxs.v|
+Z8 !s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_muxs.v|
+!i113 0
+Z9 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z10 tCvgOpt 0
+valu_480
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 5X2k]UmOgBJAeKzM:eXlb1
+IW6S[A0FhYhm9Bn1XSUF:L1
+R1
+w1779099564
+8D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_alu.v
+FD:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_alu.v
+L0 3
+R5
+R6
+!s107 xgriscv_defines.v|D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_alu.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_alu.v|
+!i113 0
+R9
+R10
+vampattern
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 dbLo298UG_XC0_X4_Ah2[2
+IEAO?BSUSYlXSlCC;izFD61
+R1
+R2
+R3
+R4
+L0 172
+R5
+R6
+R7
+R8
+!i113 0
+R9
+R10
+vcmp
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 E2^@5bR6[eUBkkjS^E_c42
+IUcH22[GaM;=BKaXl7ziI=1
+R1
+R2
+R3
+R4
+L0 162
+R5
+R6
+R7
+R8
+!i113 0
+R9
+R10
+vctrl_480
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 F>Wk?KA;1id07E_7=LO4b2
+Ie<:Um5EVanMbgjnP2bkCj1
+R1
+Z11 w1716241442
+8D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_ctl.v
+FD:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_ctl.v
+L0 3
+R5
+R6
+!s107 xgriscv_defines.v|D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_ctl.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_ctl.v|
+!i113 0
+R9
+R10
+vdmem
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 DD:mQm_VSa=_<Ghb74UA50
+IKUg1RCh00Z9jU69R@9bOC3
+R1
+Z12 w1779099616
+Z13 8D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_mem.v
+Z14 FD:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_mem.v
+L0 13
+R5
+R6
+Z15 !s107 xgriscv_defines.v|D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_mem.v|
+Z16 !s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_mem.v|
+!i113 0
+R9
+R10
+vflopenr
+Z17 !s110 1781608144
+!i10b 1
+!s100 K1:Neni>ULj_E?_<J@5We0
+IccSW<QQihn9o[5^z9Biec0
+R0
+R1
+R2
+R3
+R4
+L0 50
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+vflopenrc
+R17
+!i10b 1
+!s100 IXOV^D>I7Vdo0CQ<?LzRE0
+I1J@]>8Wi<zK][fgMJi`aR3
+R0
+R1
+R2
+R3
+R4
+L0 38
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+vfloprc
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 EI>GW4b[Fj0HcORzd7jnX1
+I_?9b`K`TQH69dD;56d;970
+R1
+R2
+R3
+R4
+L0 27
+R5
+R6
+R7
+R8
+!i113 0
+R9
+R10
+vimem
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 RZfca50[e;V[=79lDI8e63
+IZPSzPz]FYZj[lj0i=LdQL1
+R1
+R12
+R13
+R14
+L0 3
+R5
+R6
+R15
+R16
+!i113 0
+R9
+R10
+vimm
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 IfVlO<I85WgX7nDTE3JMZ0
+I35JD9<f@WdIh@ZNF2DMH[2
+R1
+R2
+R3
+R4
+L0 128
+R5
+R6
+R7
+R8
+!i113 0
+R9
+R10
+vmux2
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 J?IhA[<@PWaM2`C>0YDj52
+IY7RinX:7n]AKZcDlKZAhl2
+R1
+R2
+R3
+R4
+L0 61
+R5
+R6
+R7
+R8
+!i113 0
+R9
+R10
+vmux3
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 l8:IVXjUMT_>nc5j_3:ML2
+Ie5ga^I3m9b@V<zKUXmUOG0
+R1
+R2
+R3
+R4
+L0 69
+R5
+R6
+R7
+R8
+!i113 0
+R9
+R10
+vmux4
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 E@EL6=N`fh=I`[?nmZhD10
+IGVkATYbM>OaZCJTe]0Z3n2
+R1
+R2
+R3
+R4
+L0 77
+R5
+R6
+R7
+R8
+!i113 0
+R9
+R10
+vmux5
+R17
+!i10b 1
+!s100 zVdjSV>C^S]C@kZk`^UHQ2
+I:KY?5Yo;okP2X7KcMRgzz0
+R0
+R1
+R2
+R3
+R4
+L0 93
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+vmux6
+R17
+!i10b 1
+!s100 lJHHdQZz?83NH4<GX?Ad30
+IfKDK2ATNnH8>z^nR6AYlz2
+R0
+R1
+R2
+R3
+R4
+L0 110
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+vpcenr
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 T[kmfXgL>hiSmm`nMMQB_3
+I[`b<Jo>L6g]ZAF>GS:IUF2
+R1
+R2
+R3
+R4
+L0 4
+R5
+R6
+R7
+R8
+!i113 0
+R9
+R10
+vregfile
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 _MOlFL67<ebmZLWW^oM8^1
+IW;5h8b]46hmikmWJSCiiN0
+R1
+R11
+8D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_regfile.v
+FD:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_regfile.v
+L0 3
+R5
+Z18 !s108 1781608145.000000
+!s107 xgriscv_defines.v|D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_regfile.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_regfile.v|
+!i113 0
+R9
+R10
+vset_last_zero
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 hl4KI;?l4ETR8DilaIa083
+I93>gagBXW59KSH1IQiZ]V1
+R1
+R2
+R3
+R4
+L0 155
+R5
+R6
+R7
+R8
+!i113 0
+R9
+R10
+vsl1
+R17
+!i10b 1
+!s100 feLPMUT<faDD`J39jkTKC1
+IV:d_V_[e?NEHLFKcoBYe<1
+R0
+R1
+R2
+R3
+R4
+L0 148
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+vxgriscv_480
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 7e5C`na9]9;G=Qj[V^[663
+IHWk2e^bgf41XPhZ=SLB7R0
+R1
+Z19 w1780902004
+Z20 8D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_pp.v
+Z21 FD:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_pp.v
+L0 17
+R5
+R18
+Z22 !s107 xgriscv_defines.v|D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_pp.v|
+Z23 !s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_pp.v|
+!i113 0
+R9
+R10
+vxgriscv_cpu_480
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 LO>AK?dNSFm>PAF^I5L@C0
+IzXi1W=IG3^KZ34OUAn6;>1
+R1
+w1780836223
+8D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_cpu.v
+FD:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_cpu.v
+L0 2
+R5
+R6
+!s107 xgriscv_defines.v|D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_cpu.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_cpu.v|
+!i113 0
+R9
+R10
+vxgriscv_pipeline
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 lbCQ_CU4Q=a:X9T>PoJP22
+IkNRSFCn@3?_[<`C:Dz7>Z2
+R1
+R19
+R20
+R21
+L0 2
+R5
+R18
+R22
+R23
+!i113 0
+R9
+R10
+vxgriscv_tb
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 aUdfincMiL:Y^S1WbXB_52
+I>cXOF]aceg]MNYkefH]080
+R1
+w1780837534
+8D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_tb.v
+FD:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_tb.v
+L0 3
+R5
+R6
+!s107 xgriscv_defines.v|D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_tb.v|
+!i113 0
+R9
+R10

@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Sat Jun  6 20:30:57 2026
+# Process ID: 34412
+# Current directory: D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.runs/impl_1
+# Command line: vivado.exe -log sccomp480.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source sccomp480.tcl -notrace
+# Log file: D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.runs/impl_1/sccomp480.vdi
+# Journal file: D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source sccomp480.tcl -notrace

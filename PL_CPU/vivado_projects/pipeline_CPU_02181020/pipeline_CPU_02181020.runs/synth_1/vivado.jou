@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Sat Jun  6 21:20:03 2026
+# Process ID: 27720
+# Current directory: D:/jisuanjishejishiyanzuizhongbanbenzhen/riscv_pipeline-main1/vivado_projects/pipeline_CPU_02181020/pipeline_CPU_02181020.runs/synth_1
+# Command line: vivado.exe -log IP2SOC_Top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source IP2SOC_Top.tcl
+# Log file: D:/jisuanjishejishiyanzuizhongbanbenzhen/riscv_pipeline-main1/vivado_projects/pipeline_CPU_02181020/pipeline_CPU_02181020.runs/synth_1/IP2SOC_Top.vds
+# Journal file: D:/jisuanjishejishiyanzuizhongbanbenzhen/riscv_pipeline-main1/vivado_projects/pipeline_CPU_02181020/pipeline_CPU_02181020.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source IP2SOC_Top.tcl -notrace

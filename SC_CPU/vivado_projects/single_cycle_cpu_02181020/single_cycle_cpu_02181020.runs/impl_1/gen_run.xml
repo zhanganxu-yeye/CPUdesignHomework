@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1780749049">
+  <File Type="ROUTE-PWR" Name="sccomp480_power_routed.rpt"/>
+  <File Type="PA-TCL" Name="sccomp480.tcl"/>
+  <File Type="PWROPT-DCP" Name="sccomp480_pwropt.dcp"/>
+  <File Type="ROUTE-PWR-SUM" Name="sccomp480_power_summary_routed.pb"/>
+  <File Type="REPORTS-TCL" Name="sccomp480_reports.tcl"/>
+  <File Type="BG-DRC" Name="sccomp480.drc"/>
+  <File Type="OPT-HWDEF" Name="sccomp480.hwdef"/>
+  <File Type="OPT-DCP" Name="sccomp480_opt.dcp"/>
+  <File Type="OPT-DRC" Name="sccomp480_drc_opted.rpt"/>
+  <File Type="PLACE-DCP" Name="sccomp480_placed.dcp"/>
+  <File Type="PLACE-IO" Name="sccomp480_io_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="sccomp480_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="sccomp480_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="sccomp480_control_sets_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="sccomp480_incremental_reuse_pre_placed.rpt"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="sccomp480_postplace_pwropt.dcp"/>
+  <File Type="PHYSOPT-DCP" Name="sccomp480_physopt.dcp"/>
+  <File Type="BG-BIT" Name="sccomp480.bit"/>
+  <File Type="ROUTE-ERROR-DCP" Name="sccomp480_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="sccomp480_routed.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="sccomp480_routed_bb.dcp"/>
+  <File Type="ROUTE-DRC" Name="sccomp480_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="sccomp480_drc_routed.pb"/>
+  <File Type="ROUTE-DRC-RPX" Name="sccomp480_drc_routed.rpx"/>
+  <File Type="BITSTR-MSK" Name="sccomp480.msk"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="sccomp480_methodology_drc_routed.rpt"/>
+  <File Type="BG-BGN" Name="sccomp480.bgn"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="sccomp480_methodology_drc_routed.rpx"/>
+  <File Type="BITSTR-RBT" Name="sccomp480.rbt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="sccomp480_methodology_drc_routed.pb"/>
+  <File Type="BG-BIN" Name="sccomp480.bin"/>
+  <File Type="ROUTE-PWR-RPX" Name="sccomp480_power_routed.rpx"/>
+  <File Type="ROUTE-STATUS" Name="sccomp480_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="sccomp480_route_status.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="sccomp480_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="sccomp480_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="sccomp480_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-CLK" Name="sccomp480_clock_utilization_routed.rpt"/>
+  <File Type="RDI-RDI" Name="sccomp480.vdi"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="sccomp480_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="sccomp480_postroute_physopt_bb.dcp"/>
+  <File Type="BITSTR-NKY" Name="sccomp480.nky"/>
+  <File Type="BITSTR-BMM" Name="sccomp480_bd.bmm"/>
+  <File Type="BITSTR-MMI" Name="sccomp480.mmi"/>
+  <File Type="BITSTR-LTX" Name="sccomp480.ltx"/>
+  <File Type="BITSTR-SYSDEF" Name="sccomp480.sysdef"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/imports/vivado/ALU.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../vivado/ALU.v"/>
+        <Attr Name="ImportTime" Val="1778755862"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/vivado/DM_480.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../vivado/DM_480.v"/>
+        <Attr Name="ImportTime" Val="1778756280"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/vivado/EXT_480.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../vivado/EXT_480.v"/>
+        <Attr Name="ImportTime" Val="1720118114"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/vivado/RF.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../vivado/RF.v"/>
+        <Attr Name="ImportTime" Val="1720118114"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/vivado/alu_mux.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../vivado/alu_mux.v"/>
+        <Attr Name="ImportTime" Val="1779353654"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/vivado/ctrl_480.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../vivado/ctrl_480.v"/>
+        <Attr Name="ImportTime" Val="1778755124"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/vivado/ctrl_encode_def.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../vivado/ctrl_encode_def.v"/>
+        <Attr Name="ImportTime" Val="1778755072"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/vivado/rf_mux.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../vivado/rf_mux.v"/>
+        <Attr Name="ImportTime" Val="1778755780"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/vivado/seg7x16_480.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../vivado/seg7x16_480.v"/>
+        <Attr Name="ImportTime" Val="1720118114"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/vivado/sccomp480.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../vivado/sccomp480.v"/>
+        <Attr Name="ImportTime" Val="1778756144"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../vivado/coe/riscv_sidascsorting_fpga_02181020.coe">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="sccomp480"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/constrain/icf.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../vivado/constrain/icf.xdc"/>
+        <Attr Name="ImportTime" Val="1720118114"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2017"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+  <BlockFileSet Type="BlockSrcs" Name="dist_mem_gen_0"/>
+</GenRun>

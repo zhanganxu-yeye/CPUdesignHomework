@@ -1,0 +1,900 @@
+
+*** Running vivado
+    with args -log sccomp480.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source sccomp480.tcl
+
+
+****** Vivado v2017.4 (64-bit)
+  **** SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+  **** IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+    ** Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
+
+source sccomp480.tcl -notrace
+Command: synth_design -top sccomp480 -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 4708 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 401.070 ; gain = 97.844
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'sccomp480' [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/sccomp480.v:33]
+	Parameter LED_DATA_NUM bound to: 48 - type: integer 
+	Parameter IM_CODE_NUM bound to: 60 - type: integer 
+	Parameter MAXREGNUM bound to: 15 - type: integer 
+	Parameter DM_DATA_NUM bound to: 16 - type: integer 
+INFO: [Synth 8-638] synthesizing module 'dist_mem_gen_0' [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.runs/synth_1/.Xil/Vivado-10460-LAPTOP-Q8V4PMEK/realtime/dist_mem_gen_0_stub.v:6]
+INFO: [Synth 8-256] done synthesizing module 'dist_mem_gen_0' (1#1) [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.runs/synth_1/.Xil/Vivado-10460-LAPTOP-Q8V4PMEK/realtime/dist_mem_gen_0_stub.v:6]
+WARNING: [Synth 8-689] width (32) of port connection 'a' does not match port width (7) of module 'dist_mem_gen_0' [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/sccomp480.v:153]
+INFO: [Synth 8-638] synthesizing module 'ctrl_480' [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/ctrl_480.v:22]
+INFO: [Synth 8-256] done synthesizing module 'ctrl_480' (2#1) [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/ctrl_480.v:22]
+INFO: [Synth 8-638] synthesizing module 'EXT_480' [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/EXT_480.v:27]
+INFO: [Synth 8-256] done synthesizing module 'EXT_480' (3#1) [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/EXT_480.v:27]
+INFO: [Synth 8-638] synthesizing module 'RF_480' [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:23]
+WARNING: [Synth 8-5788] Register rf_reg[31] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[30] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[29] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[28] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[27] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[26] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[25] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[24] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[23] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[22] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[21] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[20] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[19] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[18] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[17] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[16] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[15] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[14] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[13] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[12] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[11] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[10] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[9] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[8] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[7] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[6] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[5] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[4] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[3] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[2] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[1] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+WARNING: [Synth 8-5788] Register rf_reg[0] in module RF_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:43]
+INFO: [Synth 8-256] done synthesizing module 'RF_480' (4#1) [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/RF.v:23]
+INFO: [Synth 8-638] synthesizing module 'alu_mux_480' [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/alu_mux.v:23]
+INFO: [Synth 8-256] done synthesizing module 'alu_mux_480' (5#1) [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/alu_mux.v:23]
+INFO: [Synth 8-638] synthesizing module 'alu_480' [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/ALU.v:43]
+INFO: [Synth 8-256] done synthesizing module 'alu_480' (6#1) [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/ALU.v:43]
+INFO: [Synth 8-638] synthesizing module 'DM_480' [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:9]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:48]
+WARNING: [Synth 8-5788] Register dmem_reg[511] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[510] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[509] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[508] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[507] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[506] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[505] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[504] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[503] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[502] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[501] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[500] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[499] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[498] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[497] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[496] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[495] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[494] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[493] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[492] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[491] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[490] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[489] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[488] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[487] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[486] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[485] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[484] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[483] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[482] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[481] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[480] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[479] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[478] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[477] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[476] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[475] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[474] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[473] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[472] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[471] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[470] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[469] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[468] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[467] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[466] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[465] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[464] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[463] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[462] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[461] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[460] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[459] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[458] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[457] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[456] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[455] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[454] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[453] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[452] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[451] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[450] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[449] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[448] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[447] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[446] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[445] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+WARNING: [Synth 8-5788] Register dmem_reg[444] in module DM_480 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:41]
+INFO: [Common 17-14] Message 'Synth 8-5788' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-256] done synthesizing module 'DM_480' (7#1) [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/DM_480.v:9]
+INFO: [Synth 8-638] synthesizing module 'rf_mux_480' [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/rf_mux.v:27]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/rf_mux.v:36]
+INFO: [Synth 8-256] done synthesizing module 'rf_mux_480' (8#1) [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/rf_mux.v:27]
+INFO: [Synth 8-638] synthesizing module 'seg7x16_480' [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/seg7x16_480.v:23]
+INFO: [Synth 8-256] done synthesizing module 'seg7x16_480' (9#1) [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/seg7x16_480.v:23]
+INFO: [Synth 8-256] done synthesizing module 'sccomp480' (10#1) [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/sccomp480.v:33]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[15]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[14]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[13]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[12]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[11]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[10]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[9]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[8]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[7]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[6]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[5]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[4]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[3]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[2]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[0]
+WARNING: [Synth 8-3331] design ctrl_480 has unconnected port Zero
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 658.062 ; gain = 354.836
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 658.062 ; gain = 354.836
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.runs/synth_1/.Xil/Vivado-10460-LAPTOP-Q8V4PMEK/dcp1/dist_mem_gen_0_in_context.xdc] for cell 'IP_core_480'
+Finished Parsing XDC File [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.runs/synth_1/.Xil/Vivado-10460-LAPTOP-Q8V4PMEK/dcp1/dist_mem_gen_0_in_context.xdc] for cell 'IP_core_480'
+Parsing XDC File [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc]
+WARNING: [Vivado 12-507] No nets matched 'sw_i_IBUF[15]'. [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc:5]
+WARNING: [Vivado 12-507] No nets matched 'BTNC_IBUF'. [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc:6]
+WARNING: [Vivado 12-584] No ports matched 'led_o[0]'. [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc:47]
+WARNING: [Vivado 12-584] No ports matched 'led_o[1]'. [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc:48]
+WARNING: [Vivado 12-584] No ports matched 'led_o[2]'. [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc:49]
+WARNING: [Vivado 12-584] No ports matched 'led_o[3]'. [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc:50]
+WARNING: [Vivado 12-584] No ports matched 'led_o[4]'. [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc:51]
+WARNING: [Vivado 12-584] No ports matched 'led_o[5]'. [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc:52]
+WARNING: [Vivado 12-584] No ports matched 'led_o[6]'. [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc:53]
+WARNING: [Vivado 12-584] No ports matched 'led_o[7]'. [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc:54]
+WARNING: [Vivado 12-584] No ports matched 'led_o[8]'. [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc:55]
+WARNING: [Vivado 12-584] No ports matched 'led_o[9]'. [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc:56]
+WARNING: [Vivado 12-584] No ports matched 'led_o[10]'. [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc:57]
+WARNING: [Vivado 12-584] No ports matched 'led_o[11]'. [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc:58]
+WARNING: [Vivado 12-584] No ports matched 'led_o[12]'. [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc:59]
+WARNING: [Vivado 12-584] No ports matched 'led_o[13]'. [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc:60]
+WARNING: [Vivado 12-584] No ports matched 'led_o[14]'. [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc:61]
+WARNING: [Vivado 12-584] No ports matched 'led_o[15]'. [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc:62]
+WARNING: [Vivado 12-584] No ports matched 'CPU_RESETN'. [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc:66]
+WARNING: [Vivado 12-584] No ports matched 'BTNC'. [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc:67]
+WARNING: [Vivado 12-584] No ports matched 'BTNU'. [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc:68]
+WARNING: [Vivado 12-584] No ports matched 'BTNL'. [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc:69]
+WARNING: [Vivado 12-584] No ports matched 'BTNR'. [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc:70]
+WARNING: [Vivado 12-584] No ports matched 'BTND'. [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc:71]
+Finished Parsing XDC File [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc]
+WARNING: [Project 1-498] One or more constraints failed evaluation while reading constraint file [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc] and the design contains unresolved black boxes. These constraints will be read post-synthesis (as long as their source constraint file is marked as used_in_implementation) and should be applied correctly then. You should review the constraints listed in the file [.Xil/sccomp480_propImpl.xdc] and check the run log file to verify that these constraints were correctly applied.
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/constrs_1/imports/constrain/icf.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/sccomp480_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/sccomp480_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 996.031 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:17 ; elapsed = 00:00:20 . Memory (MB): peak = 996.031 ; gain = 692.805
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:17 ; elapsed = 00:00:20 . Memory (MB): peak = 996.031 ; gain = 692.805
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property DONT_TOUCH = true for IP_core_480. (constraint file  auto generated constraint, line ).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:17 ; elapsed = 00:00:20 . Memory (MB): peak = 996.031 ; gain = 692.805
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5545] ROM "Zero0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "Zero0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "Zero0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "Zero0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "Zero0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "Zero0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "Zero0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "Zero0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "Zero0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "Zero0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "Zero0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "Zero0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5587] ROM size for "o_seg_r" is below threshold of ROM address width. It will be mapped to LUTs
+WARNING: [Synth 8-6014] Unused sequential element cnt_reg was removed.  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/seg7x16_480.v:35]
+INFO: [Synth 8-5546] ROM "LED_DATA" won't be mapped to RAM because it is too sparse
+WARNING: [Synth 8-6014] Unused sequential element clkdiv_reg was removed.  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/sccomp480.v:44]
+WARNING: [Synth 8-6014] Unused sequential element led_data_addr_reg was removed.  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/sccomp480.v:109]
+WARNING: [Synth 8-6014] Unused sequential element reg_addr_reg was removed.  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/sccomp480.v:226]
+WARNING: [Synth 8-6014] Unused sequential element dmem_addr_reg was removed.  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/sccomp480.v:303]
+WARNING: [Synth 8-327] inferring latch for variable 'WD_reg' [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/rf_mux.v:37]
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:46 ; elapsed = 00:00:53 . Memory (MB): peak = 996.031 ; gain = 692.805
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++------+---------------+------------+----------+
+|      |RTL Partition  |Replication |Instances |
++------+---------------+------------+----------+
+|1     |DM_480__GB0    |           1|     43148|
+|2     |DM_480__GB1    |           1|     12816|
+|3     |DM_480__GB2    |           1|     15779|
+|4     |DM_480__GB3    |           1|     20418|
+|5     |DM_480__GB4    |           1|     25267|
+|6     |DM_480__GB5    |           1|     31648|
+|7     |DM_480__GB6    |           1|     44591|
+|8     |DM_480__GB7    |           1|     63714|
+|9     |sccomp480__GC0 |           1|     33596|
++------+---------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 5     
+	   3 Input     32 Bit       Adders := 1     
+	   2 Input      9 Bit       Adders := 2     
+	   2 Input      6 Bit       Adders := 2     
+	   2 Input      5 Bit       Adders := 2     
+	   2 Input      3 Bit       Adders := 2     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
++---Registers : 
+	               64 Bit    Registers := 2     
+	               32 Bit    Registers := 38    
+	                9 Bit    Registers := 1     
+	                8 Bit    Registers := 513   
+	                6 Bit    Registers := 1     
+	                5 Bit    Registers := 1     
+	                3 Bit    Registers := 2     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	  49 Input     64 Bit        Muxes := 1     
+	   2 Input     64 Bit        Muxes := 2     
+	   2 Input     32 Bit        Muxes := 212   
+	  15 Input     32 Bit        Muxes := 1     
+	   4 Input     32 Bit        Muxes := 2     
+	   5 Input     32 Bit        Muxes := 2     
+	   2 Input      9 Bit        Muxes := 1     
+	   2 Input      8 Bit        Muxes := 4860  
+	   4 Input      8 Bit        Muxes := 512   
+	   3 Input      8 Bit        Muxes := 205   
+	  18 Input      8 Bit        Muxes := 1     
+	   8 Input      8 Bit        Muxes := 1     
+	   2 Input      5 Bit        Muxes := 1     
+	  20 Input      4 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 1     
+	   6 Input      3 Bit        Muxes := 1     
+	   3 Input      2 Bit        Muxes := 14    
+	   7 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 15    
+	  20 Input      1 Bit        Muxes := 1     
+	   4 Input      1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module sccomp480 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 2     
+	   2 Input      9 Bit       Adders := 2     
+	   2 Input      6 Bit       Adders := 2     
+	   2 Input      5 Bit       Adders := 2     
+	   2 Input      3 Bit       Adders := 1     
++---Registers : 
+	               64 Bit    Registers := 1     
+	               32 Bit    Registers := 4     
+	                9 Bit    Registers := 1     
+	                6 Bit    Registers := 1     
+	                5 Bit    Registers := 1     
+	                3 Bit    Registers := 1     
++---Muxes : 
+	  49 Input     64 Bit        Muxes := 1     
+	   2 Input     64 Bit        Muxes := 2     
+	   2 Input     32 Bit        Muxes := 9     
+	   5 Input     32 Bit        Muxes := 2     
+	   4 Input     32 Bit        Muxes := 1     
+	   2 Input      9 Bit        Muxes := 1     
+	   2 Input      5 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 1     
+	   6 Input      3 Bit        Muxes := 1     
+	   7 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 2     
+Module DM_480 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
+	                8 Bit    Registers := 512   
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 6     
+	   2 Input      8 Bit        Muxes := 4859  
+	   4 Input      8 Bit        Muxes := 512   
+	   3 Input      8 Bit        Muxes := 205   
+	   3 Input      2 Bit        Muxes := 14    
+	   2 Input      1 Bit        Muxes := 1     
+Module RF_480 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 32    
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 196   
+Module alu_mux_480 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+Module alu_480 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 2     
+	   3 Input     32 Bit       Adders := 1     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
++---Registers : 
+	               32 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	  15 Input     32 Bit        Muxes := 1     
+	  20 Input      4 Bit        Muxes := 1     
+	  20 Input      1 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 12    
+Module rf_mux_480 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
++---Muxes : 
+	   4 Input     32 Bit        Muxes := 1     
+	   4 Input      1 Bit        Muxes := 1     
+Module seg7x16_480 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      3 Bit       Adders := 1     
++---Registers : 
+	               64 Bit    Registers := 1     
+	                8 Bit    Registers := 1     
+	                3 Bit    Registers := 1     
++---Muxes : 
+	   2 Input      8 Bit        Muxes := 1     
+	  18 Input      8 Bit        Muxes := 1     
+	   8 Input      8 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5580] Multithreading enabled for synth_design using a maximum of 2 processes.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5545] ROM "Zero0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "Zero0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "Zero0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "Zero0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "Zero0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "Zero0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "Zero0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "Zero0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "Zero0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "Zero0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "Zero0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+INFO: [Synth 8-5545] ROM "Zero0" won't be mapped to RAM because address size (32) is larger than maximum supported(25)
+WARNING: [Synth 8-6014] Unused sequential element cnt_reg was removed.  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/seg7x16_480.v:35]
+WARNING: [Synth 8-6014] Unused sequential element clkdiv_reg was removed.  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/sccomp480.v:44]
+WARNING: [Synth 8-6014] Unused sequential element reg_addr_reg was removed.  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/sccomp480.v:226]
+WARNING: [Synth 8-6014] Unused sequential element dmem_addr_reg was removed.  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/sccomp480.v:303]
+WARNING: [Synth 8-6014] Unused sequential element led_data_addr_reg was removed.  [D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.srcs/sources_1/imports/vivado/sccomp480.v:109]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[15]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[14]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[13]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[12]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[11]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[10]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[9]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[8]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[7]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[6]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[5]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[4]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[3]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[2]
+WARNING: [Synth 8-3331] design RF_480 has unconnected port sw_i[0]
+WARNING: [Synth 8-3331] design ctrl_480 has unconnected port Zero
+INFO: [Synth 8-3886] merging instance 'led_disp_data_reg[46]' (FDCE) to 'led_disp_data_reg[38]'
+INFO: [Synth 8-3886] merging instance 'led_disp_data_reg[37]' (FDCE) to 'led_disp_data_reg[36]'
+INFO: [Synth 8-3886] merging instance 'led_disp_data_reg[33]' (FDCE) to 'led_disp_data_reg[34]'
+INFO: [Synth 8-3886] merging instance 'led_disp_data_reg[29]' (FDCE) to 'led_disp_data_reg[28]'
+INFO: [Synth 8-3886] merging instance 'led_disp_data_reg[25]' (FDCE) to 'led_disp_data_reg[26]'
+INFO: [Synth 8-3886] merging instance 'dmem_data_reg[25]' (FDCE) to 'dmem_data_reg[27]'
+INFO: [Synth 8-3886] merging instance 'dmem_data_reg[21]' (FDCE) to 'dmem_data_reg[27]'
+INFO: [Synth 8-3886] merging instance 'dmem_data_reg[17]' (FDCE) to 'dmem_data_reg[27]'
+INFO: [Synth 8-3886] merging instance 'dmem_data_reg[13]' (FDCE) to 'dmem_data_reg[27]'
+INFO: [Synth 8-3886] merging instance 'dmem_data_reg[9]' (FDCE) to 'dmem_data_reg[27]'
+INFO: [Synth 8-3886] merging instance 'led_disp_data_reg[5]' (FDCE) to 'led_disp_data_reg[4]'
+INFO: [Synth 8-3886] merging instance 'led_disp_data_reg[51]' (FDCE) to 'led_disp_data_reg[63]'
+INFO: [Synth 8-3886] merging instance 'led_disp_data_reg[35]' (FDCE) to 'led_disp_data_reg[39]'
+INFO: [Synth 8-3886] merging instance 'dmem_data_reg[27]' (FDCE) to 'dmem_data_reg[26]'
+INFO: [Synth 8-3886] merging instance 'led_disp_data_reg[19]' (FDCE) to 'led_disp_data_reg[23]'
+INFO: [Synth 8-3886] merging instance 'dmem_data_reg[19]' (FDCE) to 'dmem_data_reg[26]'
+INFO: [Synth 8-3886] merging instance 'dmem_data_reg[11]' (FDCE) to 'dmem_data_reg[26]'
+INFO: [Synth 8-3886] merging instance 'dmem_data_reg[24]' (FDCE) to 'dmem_data_reg[26]'
+INFO: [Synth 8-3886] merging instance 'dmem_data_reg[20]' (FDCE) to 'dmem_data_reg[26]'
+INFO: [Synth 8-3886] merging instance 'dmem_data_reg[16]' (FDCE) to 'dmem_data_reg[26]'
+INFO: [Synth 8-3886] merging instance 'dmem_data_reg[12]' (FDCE) to 'dmem_data_reg[26]'
+INFO: [Synth 8-3886] merging instance 'dmem_data_reg[8]' (FDCE) to 'dmem_data_reg[26]'
+INFO: [Synth 8-3886] merging instance 'dmem_data_reg[26]' (FDCE) to 'dmem_data_reg[23]'
+INFO: [Synth 8-3886] merging instance 'dmem_data_reg[22]' (FDCE) to 'dmem_data_reg[23]'
+INFO: [Synth 8-3886] merging instance 'dmem_data_reg[18]' (FDCE) to 'dmem_data_reg[23]'
+INFO: [Synth 8-3886] merging instance 'dmem_data_reg[14]' (FDCE) to 'dmem_data_reg[23]'
+INFO: [Synth 8-3886] merging instance 'dmem_data_reg[10]' (FDCE) to 'dmem_data_reg[23]'
+INFO: [Synth 8-3886] merging instance 'led_disp_data_reg[63]' (FDCE) to 'led_disp_data_reg[55]'
+INFO: [Synth 8-3886] merging instance 'led_disp_data_reg[39]' (FDCE) to 'led_disp_data_reg[31]'
+INFO: [Synth 8-3886] merging instance 'dmem_data_reg[23]' (FDCE) to 'dmem_data_reg[15]'
+INFO: [Synth 8-3886] merging instance 'pc_reg[9]' (FDCE) to 'pc_reg[31]'
+INFO: [Synth 8-3886] merging instance 'pc_reg[10]' (FDCE) to 'pc_reg[31]'
+INFO: [Synth 8-3886] merging instance 'pc_reg[11]' (FDCE) to 'pc_reg[31]'
+INFO: [Synth 8-3886] merging instance 'pc_reg[12]' (FDCE) to 'pc_reg[31]'
+INFO: [Synth 8-3886] merging instance 'pc_reg[13]' (FDCE) to 'pc_reg[31]'
+INFO: [Synth 8-3886] merging instance 'pc_reg[14]' (FDCE) to 'pc_reg[31]'
+INFO: [Synth 8-3886] merging instance 'pc_reg[15]' (FDCE) to 'pc_reg[31]'
+INFO: [Synth 8-3886] merging instance 'pc_reg[16]' (FDCE) to 'pc_reg[31]'
+INFO: [Synth 8-3886] merging instance 'pc_reg[17]' (FDCE) to 'pc_reg[31]'
+INFO: [Synth 8-3886] merging instance 'pc_reg[18]' (FDCE) to 'pc_reg[31]'
+INFO: [Synth 8-3886] merging instance 'pc_reg[19]' (FDCE) to 'pc_reg[31]'
+INFO: [Synth 8-3886] merging instance 'pc_reg[20]' (FDCE) to 'pc_reg[31]'
+INFO: [Synth 8-3886] merging instance 'pc_reg[21]' (FDCE) to 'pc_reg[31]'
+INFO: [Synth 8-3886] merging instance 'pc_reg[22]' (FDCE) to 'pc_reg[31]'
+INFO: [Synth 8-3886] merging instance 'pc_reg[23]' (FDCE) to 'pc_reg[31]'
+INFO: [Synth 8-3886] merging instance 'pc_reg[24]' (FDCE) to 'pc_reg[31]'
+INFO: [Synth 8-3886] merging instance 'pc_reg[25]' (FDCE) to 'pc_reg[31]'
+INFO: [Synth 8-3886] merging instance 'pc_reg[26]' (FDCE) to 'pc_reg[31]'
+INFO: [Synth 8-3886] merging instance 'pc_reg[27]' (FDCE) to 'pc_reg[31]'
+INFO: [Synth 8-3886] merging instance 'pc_reg[28]' (FDCE) to 'pc_reg[31]'
+INFO: [Synth 8-3886] merging instance 'pc_reg[29]' (FDCE) to 'pc_reg[31]'
+INFO: [Synth 8-3886] merging instance 'pc_reg[30]' (FDCE) to 'pc_reg[31]'
+INFO: [Synth 8-3886] merging instance 'pc_reg[31]' (FDCE) to 'pc_reg[8]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pc_reg[8] )
+INFO: [Synth 8-3886] merging instance 'led_disp_data_reg[3]' (FDCE) to 'led_disp_data_reg[7]'
+INFO: [Synth 8-3886] merging instance 'u_seg7x16_480/i_data_store_reg[46]' (FDC) to 'u_seg7x16_480/i_data_store_reg[38]'
+INFO: [Synth 8-3886] merging instance 'u_seg7x16_480/i_data_store_reg[37]' (FDC) to 'u_seg7x16_480/i_data_store_reg[36]'
+INFO: [Synth 8-3886] merging instance 'u_seg7x16_480/i_data_store_reg[33]' (FDC) to 'u_seg7x16_480/i_data_store_reg[34]'
+INFO: [Synth 8-3886] merging instance 'u_seg7x16_480/i_data_store_reg[51]' (FDC) to 'u_seg7x16_480/i_data_store_reg[63]'
+INFO: [Synth 8-3886] merging instance 'u_seg7x16_480/i_data_store_reg[35]' (FDC) to 'u_seg7x16_480/i_data_store_reg[39]'
+INFO: [Synth 8-3886] merging instance 'u_seg7x16_480/i_data_store_reg[63]' (FDC) to 'u_seg7x16_480/i_data_store_reg[55]'
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[15][0]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[15][1]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[15][2]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[15][3]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[14][1]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[14][2]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[14][3]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[13][0]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[13][2]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[13][3]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[12][2]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[12][3]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[11][0]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[11][1]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[11][3]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[10][1]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[10][3]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[9][0]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[9][3]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[8][3]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[3][0]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[3][1]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[2][1]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[1][0]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[5][0]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[5][2]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[4][2]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[7][0]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[7][1]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[7][2]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[6][1]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[6][2]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[31][0]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[31][1]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[31][2]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[31][3]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[31][4]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[30][1]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[30][2]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[30][3]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[30][4]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[29][0]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[29][2]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[29][3]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[29][4]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[28][2]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[28][3]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[28][4]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[27][0]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[27][1]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[27][3]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[27][4]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[26][1]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[26][3]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[26][4]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[25][0]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[25][3]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[25][4]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[24][3]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[24][4]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[19][0]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[19][1]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[19][4]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[18][1]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[18][4]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[17][0]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[17][4]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[16][4]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[21][0]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[21][2]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[21][4]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[20][2]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[20][4]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[23][0]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[23][1]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[23][2]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[23][4]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[22][1]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[22][2]_LDC )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (U_RF_480/\rf_reg[22][4]_LDC )
+WARNING: [Synth 8-3332] Sequential element (rf_reg[31][4]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[31][4]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[31][3]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[31][3]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[31][2]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[31][2]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[31][1]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[31][1]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[31][0]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[31][0]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[30][4]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[30][4]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[30][3]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[30][3]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[30][2]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[30][2]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[30][1]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[30][1]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[29][4]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[29][4]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[29][3]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[29][3]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[29][2]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[29][2]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[29][0]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[29][0]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[28][4]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[28][4]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[28][3]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[28][3]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[28][2]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[28][2]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[27][4]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[27][4]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[27][3]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[27][3]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[27][1]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[27][1]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[27][0]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[27][0]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[26][4]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[26][4]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[26][3]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[26][3]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[26][1]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[26][1]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[25][4]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[25][4]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[25][3]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[25][3]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[25][0]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[25][0]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[24][4]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[24][4]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[24][3]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[24][3]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[23][4]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[23][4]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[23][2]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[23][2]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[23][1]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[23][1]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[23][0]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[23][0]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[22][4]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[22][4]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[22][2]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[22][2]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[22][1]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[22][1]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[21][4]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[21][4]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[21][2]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[21][2]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[21][0]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[21][0]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[20][4]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[20][4]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[20][2]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[20][2]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[19][4]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[19][4]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[19][1]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[19][1]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[19][0]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[19][0]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[18][4]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[18][4]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[18][1]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[18][1]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[17][4]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[17][4]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[17][0]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[17][0]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[16][4]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[16][4]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[15][3]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[15][3]_C) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[15][2]_LDC) is unused and will be removed from module RF_480.
+WARNING: [Synth 8-3332] Sequential element (rf_reg[15][2]_C) is unused and will be removed from module RF_480.
+INFO: [Common 17-14] Message 'Synth 8-3332' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Common 17-14] Message 'Synth 8-3332' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:24 ; elapsed = 00:01:47 . Memory (MB): peak = 1082.082 ; gain = 778.855
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++------+---------------+------------+----------+
+|      |RTL Partition  |Replication |Instances |
++------+---------------+------------+----------+
+|1     |DM_480__GB0    |           1|     36335|
+|2     |DM_480__GB1    |           1|      5957|
+|3     |DM_480__GB2    |           1|     10933|
+|4     |DM_480__GB3    |           1|     12660|
+|5     |DM_480__GB4    |           1|     20361|
+|6     |DM_480__GB5    |           1|     25690|
+|7     |DM_480__GB6    |           1|     11007|
+|8     |DM_480__GB7    |           1|      4347|
+|9     |sccomp480__GC0 |           1|     17201|
++------+---------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:28 ; elapsed = 00:01:53 . Memory (MB): peak = 1221.680 ; gain = 918.453
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:32 ; elapsed = 00:01:57 . Memory (MB): peak = 1299.727 ; gain = 996.500
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++------+---------------+------------+----------+
+|      |RTL Partition  |Replication |Instances |
++------+---------------+------------+----------+
+|1     |DM_480__GB0    |           1|     36335|
+|2     |DM_480__GB1    |           1|      5957|
+|3     |DM_480__GB2    |           1|     10933|
+|4     |DM_480__GB3    |           1|     12660|
+|5     |DM_480__GB4    |           1|     20361|
+|6     |DM_480__GB5    |           1|     25689|
+|7     |DM_480__GB6    |           1|     11007|
+|8     |DM_480__GB7    |           1|      4347|
+|9     |sccomp480__GC0 |           1|     17201|
++------+---------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:40 ; elapsed = 00:02:13 . Memory (MB): peak = 1299.727 ; gain = 996.500
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++------+---------------+------------+----------+
+|      |RTL Partition  |Replication |Instances |
++------+---------------+------------+----------+
+|1     |DM_480__GB0    |           1|     16260|
+|2     |DM_480__GB2    |           1|      4908|
+|3     |DM_480__GB3    |           1|      5917|
+|4     |DM_480__GB4    |           1|      8791|
+|5     |DM_480__GB5    |           1|     11140|
+|6     |DM_480__GB6    |           1|      4699|
+|7     |sccomp480__GC0 |           1|      7635|
++------+---------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:54 ; elapsed = 00:02:29 . Memory (MB): peak = 1299.727 ; gain = 996.500
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:54 ; elapsed = 00:02:29 . Memory (MB): peak = 1299.727 ; gain = 996.500
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:57 ; elapsed = 00:02:32 . Memory (MB): peak = 1299.727 ; gain = 996.500
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:59 ; elapsed = 00:02:34 . Memory (MB): peak = 1299.727 ; gain = 996.500
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:02:01 ; elapsed = 00:02:36 . Memory (MB): peak = 1299.727 ; gain = 996.500
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:02:01 ; elapsed = 00:02:36 . Memory (MB): peak = 1299.727 ; gain = 996.500
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+---------------+----------+
+|      |BlackBox name  |Instances |
++------+---------------+----------+
+|1     |dist_mem_gen_0 |         1|
++------+---------------+----------+
+
+Report Cell Usage: 
++------+---------------+------+
+|      |Cell           |Count |
++------+---------------+------+
+|1     |dist_mem_gen_0 |     1|
+|2     |BUFG           |     3|
+|3     |CARRY4         |    96|
+|4     |LUT1           |    14|
+|5     |LUT2           |  4195|
+|6     |LUT3           |  4360|
+|7     |LUT4           |  4775|
+|8     |LUT5           |  2898|
+|9     |LUT6           | 24383|
+|10    |MUXF7          |  3127|
+|11    |MUXF8          |  1352|
+|12    |FDCE           |  6086|
+|13    |FDCP           |   480|
+|14    |FDPE           |  3609|
+|15    |FDSE           |    32|
+|16    |LD             |    32|
+|17    |LDC            |  3520|
+|18    |IBUF           |    18|
+|19    |OBUF           |    16|
++------+---------------+------+
+
+Report Instance Areas: 
++------+----------------+------------+------+
+|      |Instance        |Module      |Cells |
++------+----------------+------------+------+
+|1     |top             |            | 59028|
+|2     |  U_DM_480      |DM_480      | 29726|
+|3     |  U_EXT_480     |EXT_480     |   484|
+|4     |  U_RF_480      |RF_480      |  7830|
+|5     |  U_RF_mux_480  |rf_mux_480  |   419|
+|6     |  U_alu_480     |alu_480     | 17295|
+|7     |  U_alu_mux_480 |alu_mux_480 |    52|
+|8     |  u_seg7x16_480 |seg7x16_480 |   228|
++------+----------------+------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:02:01 ; elapsed = 00:02:36 . Memory (MB): peak = 1299.727 ; gain = 996.500
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 127 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:47 ; elapsed = 00:02:30 . Memory (MB): peak = 1299.727 ; gain = 658.531
+Synthesis Optimization Complete : Time (s): cpu = 00:02:01 ; elapsed = 00:02:37 . Memory (MB): peak = 1299.727 ; gain = 996.500
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 8625 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 1 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 4032 instances were transformed.
+  FDCP => FDCP (FDCE, FDPE, LUT3, LDCE, VCC): 480 instances
+  LD => LDCE: 32 instances
+  LDC => LDCE: 3520 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+205 Infos, 269 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:02:07 ; elapsed = 00:02:45 . Memory (MB): peak = 1299.727 ; gain = 1007.992
+INFO: [Common 17-1381] The checkpoint 'D:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/vivado_projects/single_cycle_cpu_02181020/single_cycle_cpu_02181020.runs/synth_1/sccomp480.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1299.727 ; gain = 0.000
+INFO: [runtcl-4] Executing : report_utilization -file sccomp480_utilization_synth.rpt -pb sccomp480_utilization_synth.pb
+report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.106 . Memory (MB): peak = 1299.727 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Sat Jun  6 20:29:36 2026...

@@ -1,0 +1,91 @@
+D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_muxs.v {1 {vlog -work work -vopt -stats=none D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_muxs.v
+Model Technology ModelSim SE-64 vlog 10.5 Compiler 2016.02 Feb 13 2016
+-- Compiling module pcenr
+-- Compiling module addr_adder
+-- Compiling module floprc
+-- Compiling module flopenrc
+-- Compiling module flopenr
+-- Compiling module mux2
+-- Compiling module mux3
+-- Compiling module mux4
+-- Compiling module mux5
+-- Compiling module mux6
+-- Compiling module imm
+-- Compiling module sl1
+-- Compiling module set_last_zero
+-- Compiling module cmp
+-- Compiling module ampattern
+
+Top level modules:
+	pcenr
+	addr_adder
+	floprc
+	flopenrc
+	flopenr
+	mux2
+	mux3
+	mux4
+	mux5
+	mux6
+	imm
+	sl1
+	set_last_zero
+	cmp
+	ampattern
+
+} {} {}} D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_regfile.v {1 {vlog -work work -vopt -stats=none D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_regfile.v
+Model Technology ModelSim SE-64 vlog 10.5 Compiler 2016.02 Feb 13 2016
+-- Compiling module regfile
+
+Top level modules:
+	regfile
+
+} {} {}} D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_defines.v {1 {vlog -work work -vopt -stats=none D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_defines.v
+Model Technology ModelSim SE-64 vlog 10.5 Compiler 2016.02 Feb 13 2016
+
+} {} {}} D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_alu.v {1 {vlog -work work -vopt -stats=none D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_alu.v
+Model Technology ModelSim SE-64 vlog 10.5 Compiler 2016.02 Feb 13 2016
+-- Compiling module alu_480
+
+Top level modules:
+	alu_480
+
+} {} {}} D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_tb.v {1 {vlog -work work -vopt -stats=none D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_tb.v
+Model Technology ModelSim SE-64 vlog 10.5 Compiler 2016.02 Feb 13 2016
+-- Compiling module xgriscv_tb
+
+Top level modules:
+	xgriscv_tb
+
+} {} {}} D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_mem.v {1 {vlog -work work -vopt -stats=none D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_mem.v
+Model Technology ModelSim SE-64 vlog 10.5 Compiler 2016.02 Feb 13 2016
+-- Compiling module imem
+-- Compiling module dmem
+
+Top level modules:
+	imem
+	dmem
+
+} {} {}} D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_ctl.v {1 {vlog -work work -vopt -stats=none D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_ctl.v
+Model Technology ModelSim SE-64 vlog 10.5 Compiler 2016.02 Feb 13 2016
+-- Compiling module ctrl_480
+
+Top level modules:
+	ctrl_480
+
+} {} {}} D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_pp.v {1 {vlog -work work -vopt -stats=none D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_pp.v
+Model Technology ModelSim SE-64 vlog 10.5 Compiler 2016.02 Feb 13 2016
+-- Compiling module xgriscv_pipeline
+-- Compiling module xgriscv_480
+
+Top level modules:
+	xgriscv_pipeline
+
+} {} {}} D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_cpu.v {1 {vlog -work work -vopt -stats=none D:/jisuanjishejishiyanzuizhongbanbenzhen/yanshou/PL_CPU/modelsimnewnew/xgriscv_cpu.v
+Model Technology ModelSim SE-64 vlog 10.5 Compiler 2016.02 Feb 13 2016
+-- Compiling module xgriscv_cpu_480
+
+Top level modules:
+	xgriscv_cpu_480
+
+} {} {}}

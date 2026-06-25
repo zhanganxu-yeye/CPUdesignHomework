@@ -1,0 +1,273 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/jisuanjishejishiyanzuizhongbanbenzhen/single-cycle-CPU-main1/modelsim
+valu_480
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+r1
+!s85 0
+31
+!i10b 1
+!s100 6MjhUoY^72MHM`eff@HfV1
+IMNloal_Z12Vl=YGNEU;kk1
+R0
+w1778754920
+8xgriscv_alu.v
+Fxgriscv_alu.v
+L0 3
+Z2 OL;L;10.5;63
+Z3 !s108 1780819852.000000
+Z4 !s107 xgriscv_tb.v|xgriscv_sc.v|xgriscv_rfmux.v|xgriscv_regfile.v|xgriscv_pc.v|xgriscv_npc.v|xgriscv_mem.v|xgriscv_ext.v|xgriscv_defines.v|xgriscv_ctl.v|xgriscv_cpu.v|xgriscv_alumux.v|xgriscv_alu.v|
+Z5 !s90 -reportprogress|300|xgriscv_alu.v|xgriscv_alumux.v|xgriscv_cpu.v|xgriscv_ctl.v|xgriscv_defines.v|xgriscv_ext.v|xgriscv_mem.v|xgriscv_npc.v|xgriscv_pc.v|xgriscv_regfile.v|xgriscv_rfmux.v|xgriscv_sc.v|xgriscv_tb.v|
+!i113 0
+Z6 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z7 tCvgOpt 0
+valu_mux_480
+R1
+r1
+!s85 0
+31
+!i10b 1
+!s100 QLKgNc2:I8a0>EdgPCBPU0
+IzQA]Q>m:L=P5Ni0NRHhnF3
+R0
+Z8 w1720118114
+8xgriscv_alumux.v
+Fxgriscv_alumux.v
+L0 1
+R2
+R3
+R4
+R5
+!i113 0
+R6
+R7
+vctrl_480
+R1
+r1
+!s85 0
+31
+!i10b 1
+!s100 aizb`8?[^V]URO>VoiZ`k2
+IYX:=nXjQk^gQP5XmgY><b3
+R0
+w1778754906
+8xgriscv_ctl.v
+Fxgriscv_ctl.v
+L0 1
+R2
+R3
+R4
+R5
+!i113 0
+R6
+R7
+vdmem
+R1
+r1
+!s85 0
+31
+!i10b 1
+!s100 6h5AXT7ZQKJRH;hf47oA23
+IYc5odl82JS6<m<aFUeZCM3
+R0
+R8
+Z9 8xgriscv_mem.v
+Z10 Fxgriscv_mem.v
+L0 12
+R2
+R3
+R4
+R5
+!i113 0
+R6
+R7
+vEXT_480
+R1
+r1
+!s85 0
+31
+!i10b 1
+!s100 7Eh^M<2DFUjlaT;HIFoAB2
+INl_?<Fe?g:GMLlUa>OVi;1
+R0
+R8
+8xgriscv_ext.v
+Fxgriscv_ext.v
+L0 2
+R2
+R3
+R4
+R5
+!i113 0
+R6
+R7
+n@e@x@t_480
+vimem
+R1
+r1
+!s85 0
+31
+!i10b 1
+!s100 hJ6U8nn`8GgHGI:6Ae_Ih0
+In4Yi=YGB8oEFEV?Jbk9nO2
+R0
+R8
+R9
+R10
+L0 3
+R2
+R3
+R4
+R5
+!i113 0
+R6
+R7
+vNPC
+R1
+r1
+!s85 0
+31
+!i10b 1
+!s100 RP8DifTlD=Af2:2YTEfeJ2
+ICKIKNeP3l0A9]IMQHS=:H3
+R0
+w1778754932
+8xgriscv_npc.v
+Fxgriscv_npc.v
+L0 2
+R2
+R3
+R4
+R5
+!i113 0
+R6
+R7
+n@n@p@c
+vPC
+R1
+r1
+!s85 0
+31
+!i10b 1
+!s100 R<3jX<=Ki1c[T80b^a>F?3
+IbdM@U`n<UM19D>X9`SABz2
+R0
+R8
+8xgriscv_pc.v
+Fxgriscv_pc.v
+L0 1
+R2
+R3
+R4
+R5
+!i113 0
+R6
+R7
+n@p@c
+vregfile
+R1
+r1
+!s85 0
+31
+!i10b 1
+!s100 @`LkBRJ4GTS0`5LX<:TI61
+IHdb[mDnFX]=35GV6k;[Wi1
+R0
+R8
+8xgriscv_regfile.v
+Fxgriscv_regfile.v
+L0 3
+R2
+R3
+R4
+R5
+!i113 0
+R6
+R7
+vrf_mux_480
+R1
+r1
+!s85 0
+31
+!i10b 1
+!s100 1gcWnBne04ZVMz_b5R@6;3
+Idb<lLh5e72C0Jzl`l4ba70
+R0
+R8
+8xgriscv_rfmux.v
+Fxgriscv_rfmux.v
+L0 3
+R2
+R3
+R4
+R5
+!i113 0
+R6
+R7
+vxgriscv_cpu_480
+R1
+r1
+!s85 0
+31
+!i10b 1
+!s100 P_T1UD7C`YQMBdI:HHI6S1
+I5W6Xm8JYQz1=]o>?cfRi23
+R0
+w1778754946
+8xgriscv_cpu.v
+Fxgriscv_cpu.v
+L0 2
+R2
+R3
+R4
+R5
+!i113 0
+R6
+R7
+vxgriscv_sc
+R1
+r1
+!s85 0
+31
+!i10b 1
+!s100 C_RHc]P>4`BgDKhzmGTnU1
+I;UY`1k98m_HWc1o9c7]C@2
+R0
+R8
+8xgriscv_sc.v
+Fxgriscv_sc.v
+L0 2
+R2
+R3
+R4
+R5
+!i113 0
+R6
+R7
+vxgriscv_tb
+R1
+r1
+!s85 0
+31
+!i10b 1
+!s100 Jz1ZP;``?YBfZH8IF:nM=3
+I>I41O;JM?8X_Y7`^OQ^9o0
+R0
+w1780819628
+8xgriscv_tb.v
+Fxgriscv_tb.v
+L0 3
+R2
+R3
+R4
+R5
+!i113 0
+R6
+R7
